@@ -1,0 +1,45 @@
+LESSON REMINDER TEMPLATE
+========================
+
+Lesson: [Name of the lesson or insight]
+Source: [Book / Podcast / Mentor / Experience]
+Date Learned: [DD-MM-YYYY]
+
+THE LESSON:
+Write the key lesson or insight here in 2-3 sentences max.
+
+WHY IT MATTERS:
+Explain why this lesson is important and how it applies to your business.
+
+EXAMPLE:
+Give a real example of this lesson in action.
+
+ACTION:
+What will you do differently because of this lesson?
+
+REMINDER FREQUENCY: [Daily / Weekly / Monthly]
+
+---
+Example:
+
+Lesson: Speed of Implementation
+Source: Alex Hormozi - YouTube
+Date Learned: 15-03-2026
+
+THE LESSON:
+The gap between learning and doing is where most people fail. The faster
+you implement what you learn, the faster you get results. Knowledge without
+action is useless.
+
+WHY IT MATTERS:
+We tend to consume content endlessly without taking action. Every day you
+wait to implement is a day of lost revenue and learning.
+
+EXAMPLE:
+After watching a video on cold email, I set up 3 domains and sent 100
+emails within 48 hours instead of spending a week "perfecting" the copy.
+
+ACTION:
+Implement within 24 hours of learning something new. No exceptions.
+
+REMINDER FREQUENCY: Daily
